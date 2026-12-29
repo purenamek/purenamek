@@ -15,6 +15,6 @@ Favourite tool stack: Obsidian + LaTeX, primarily for academics.
 ## Some fun facts: 
   - Strong believer in philosophy. 
   - Enjoy reading into History (Romans, Illyrians, Thracians, Ancient Greeks, etc...)
-  - Love video games, Bloodborne, God of War, Rayman are some of my personal favourites.
-  - Long time anime fan, One Punch Man, Black Clover, Dragon Ball, Naruto are some of my favourites.
+  - Love video games, Paladins, Overwatch, Bloodborne, God of War, Rayman are some of my personal favourites.
+  - One Punch Man, Black Clover, Dragon Ball, Naruto are my top 4 favourite anime (in no particular order).
   - I workout 💪. 
