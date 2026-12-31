@@ -1,7 +1,7 @@
 # Wassup, 👋
 I like to be time efficient so here it is:
 
-I'm Oltion, currently a student at *U of T* and have hopes of eventually becoming an FSA one day
+I'm Oltion, currently a student at *University of Toronto* and have hopes of eventually becoming an FSA one day
 
 I would describe myself as a statistician of my own personal decisions, though we all are. 
 
