@@ -3,7 +3,7 @@ I like to be time efficient so here it is:
 
 I'm Oltion, currently a student at *U of T* and have hopes of eventually becoming an FSA one day
 
-I would would describe myself as a statistician of my own personal decisions, though we all are. 
+I would describe myself as a statistician of my own personal decisions, though we all are. 
 
 I am both pedantic and a planner.
 
